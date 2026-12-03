@@ -1,0 +1,11 @@
+# Project documentation folder
+
+Documentation created during the Railway Ticket Booking System 15-stage development:
+
+- STAGE 02: docs/REQUIREMENTS.md
+- STAGE 03: docs/ARCHITECTURE.md
+- STAGE 04: docs/DATABASE.md
+- STAGE 05: docs/API.md
+- STAGE 15: docs/DEPLOYMENT.md
+
+Do not build application features in this folder.
