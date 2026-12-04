@@ -1,0 +1,1 @@
+// Payment validation schema placeholder

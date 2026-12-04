@@ -1,0 +1,1 @@
+// Booking validation schema placeholder

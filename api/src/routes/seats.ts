@@ -1,0 +1,1 @@
+// Seats routes placeholder
